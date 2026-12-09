@@ -1,0 +1,11 @@
+{
+  "assistant_name": "Nova",
+  "default_city": "Cairo",
+  "contacts": {
+    "test": "your.test.inbox@example.com"
+  },
+  "custom_commands": {
+    "open youtube": {"type": "open_url", "value": "https://www.youtube.com"},
+    "who made you": {"type": "say", "value": "I was built in Python for the Oasis Infobyte internship."}
+  }
+}

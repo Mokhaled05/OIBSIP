@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Secrets - never commit these
+.env
+*.env
+
+# Local databases created when the apps run
+*.db
